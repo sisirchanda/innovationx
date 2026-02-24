@@ -1,0 +1,13 @@
+{
+  "name": "innovationx",
+  "private": true,
+  "version": "0.0.1",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "echo \"No apps yet\"",
+    "build": "echo \"Nothing to build yet\""
+  }
+}
