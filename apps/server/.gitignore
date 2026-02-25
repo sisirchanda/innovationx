@@ -4,6 +4,7 @@ apps/server/node_modules
 # Keep environment variables out of version control
 .env
 apps/server/.env
+apps/web/.env.local
 
 # Prisma generated files
 node_modules/.prisma
